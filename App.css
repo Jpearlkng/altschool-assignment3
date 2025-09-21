@@ -1,0 +1,477 @@
+/* CSS Reset - removing default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Container for centering content */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header section styling */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Cart section */
+.cart-section {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.cart-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.cart-count {
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    min-width: 18px;
+    text-align: center;
+}
+
+/* Featured product section */
+.featured-section {
+    margin-bottom: 40px;
+    padding: 20px 0;
+}
+
+.featured-product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.featured-image-container {
+    width: 100%;
+}
+
+.featured-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Featured product details */
+.featured-details {
+    padding: 0 20px;
+}
+
+.featured-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.featured-price {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+/* Info boxes styling */
+.info-box {
+    background-color: #f8f8f8;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.info-box h3 {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.about-section, .also-buy-section, .details-section {
+    margin-bottom: 25px;
+}
+
+.about-section h3, .also-buy-section h3, .details-section h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.about-section p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* People also buy images */
+.also-buy-items {
+    display: flex;
+    gap: 15px;
+}
+
+.also-buy-items img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.details-section p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+/* Add to cart button */
+.add-to-cart-btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #333;
+}
+
+/* Main content layout */
+.main-content {
+    padding: 20px 0;
+}
+
+.content-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 40px;
+}
+
+/* Sidebar filters */
+.sidebar {
+    padding-right: 20px;
+}
+
+.filter-group {
+    margin-bottom: 35px;
+}
+
+.filter-group h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+/* Filter options styling */
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filter-option {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-option input[type="checkbox"] {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.filter-option span {
+    color: #666;
+}
+
+/* Price range inputs */
+.price-inputs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.price-inputs input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Clear button */
+.clear-btn {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 8px 20px;
+    font-size: 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    letter-spacing: 1px;
+}
+
+.clear-btn:hover {
+    background-color: #f5f5f5;
+}
+
+/* Products section */
+.products-section {
+    min-height: 500px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-header h2 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.italic-text {
+    font-style: italic;
+    color: #999;
+}
+
+/* Sort dropdown */
+.sort-options select {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* Products grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Slightly smaller min-width */
+    gap: 25px; /* Adjust spacing */
+    margin-bottom: 40px;
+}
+
+/* Individual product card */
+.product-card {
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    transition: box-shadow 0.3s;
+    background: white; /* Add white background */
+    border: 1px solid #f0f0f0; /* Optional: light border */
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 250px; /* Make it taller for more square/portrait look */
+    object-fit: cover;
+    object-position: center; /* Center the image when cropping */
+    border-radius: 6px;
+    margin-bottom: 15px;
+    display: block;
+}
+.product-name {
+    font-size: 16px;
+    margin-bottom: 8px;
+    font-weight: normal;
+}
+
+.product-price {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.product-card .add-to-cart-btn {
+    width: auto;
+    padding: 8px 20px;
+    font-size: 12px;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.pagination button {
+    background: none;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.pagination button:hover {
+    background-color: #f0f0f0;
+}
+
+.pagination button.active {
+    background-color: black;
+    color: white;
+}
+
+.prev-btn, .next-btn {
+    font-size: 18px;
+    padding: 8px 12px;
+}
+
+.page-btn {
+    min-width: 35px;
+}
+
+/* Responsive design for mobile */
+@media screen and (max-width: 768px) {
+    .header {
+        padding: 10px 20px;
+    }
+    
+    .featured-product {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .featured-details {
+        padding: 0;
+    }
+    
+    .content-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .sidebar {
+        padding-right: 0;
+        order: 2;
+    }
+    
+    .products-section {
+        order: 1;
+    }
+    
+    .products-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .featured-title {
+        font-size: 24px;
+    }
+    
+    .also-buy-items {
+        flex-wrap: wrap;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    
+    .product-card {
+        padding: 10px;
+    }
+}
+
+/* Featured image container with label */
+.featured-image-container {
+    position: relative;
+    width: 100%;
+}
+
+.photo-of-day-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 15px;
+    z-index: 10;
+}
+
+/* Update the about section */
+.about-section {
+    margin-bottom: 25px;
+}
+
+.category-tag {
+    background: #f0f0f0;
+    display: inline-block;
+    padding: 4px 12px;
+    font-size: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    color: #666;
+}
+
+/* Make people also buy images smaller */
+.also-buy-items img {
+    width: 60px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 8px;
+}
+
+/* Update featured product grid for better spacing */
+.featured-product {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
